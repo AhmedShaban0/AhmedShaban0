@@ -46,21 +46,6 @@ I build practical projects that turn data into useful insights and intelligent a
 | [IMDB Sentiment Analysis](https://github.com/AhmedShaban0/IMDB-Sentiment-Analysis) | NLP project that classifies movie review sentiment. [Live app](https://ahmedshaban0-imdb-sentiment-analysis-app-enwzni.streamlit.app/) |
 | [Supply Chain Analytics](https://github.com/AhmedShaban0/Supply_Chain_Project_DEPI) | Analytics project using Excel, SQL, Python, and Tableau. |
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AhmedShaban0&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/AhmedShaban0)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedShaban0&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/AhmedShaban0)
-
-</div>
-
-## 🌱 Contribution Activity
-
-<div align="center">
-
-[![Ahmed's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AhmedShaban0&theme=tokyo-night&hide_border=true)](https://github.com/AhmedShaban0)
-
 </div>
 
 <div align="center">
