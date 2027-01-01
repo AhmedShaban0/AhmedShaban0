@@ -19,35 +19,6 @@ I build practical projects that turn data into useful insights and intelligent a
 - I work on projects covering data preparation, modeling, analysis, and interactive apps.
 - My projects include wildfire risk prediction, sentiment analysis, and business analytics.
 
-## 🧰 Technical Stack
-
-**Languages & data:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-
-**Machine Learning & analytics:**  
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-**Apps & visualization:**  
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [California Wildfire Prediction & 3D Digital Twin](https://github.com/AhmedShaban0/CaliforniaWildfire-Prediction-DigitalTwin) | Geospatial machine learning project with interactive wildfire risk maps and a 3D digital twin. [Live app](https://california-wildfire.streamlit.app/) |
-| [AI Fitness Coach](https://github.com/AhmedShaban0/AI-Fitness-Coach) | Fitness prediction and analytics app built with Streamlit. [Live app](https://ai-fitness-coach-rfcmrhpdaqv9qcvjpuc4am.streamlit.app/) |
-| [IMDB Sentiment Analysis](https://github.com/AhmedShaban0/IMDB-Sentiment-Analysis) | NLP project that classifies movie review sentiment. [Live app](https://ahmedshaban0-imdb-sentiment-analysis-app-enwzni.streamlit.app/) |
-| [Supply Chain Analytics](https://github.com/AhmedShaban0/Supply_Chain_Project_DEPI) | Analytics project using Excel, SQL, Python, and Tableau. |
-
-</div>
-
 <div align="center">
 
 *Thanks for visiting my profile!*
