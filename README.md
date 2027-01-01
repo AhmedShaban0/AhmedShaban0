@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Ahmed Shaban
 
-### Data Science | AI & Machine Learning | Data Analytics
+### Data Science | AI & Machine Learning | Data Analytics | FDE
 
 I build practical projects that turn data into useful insights and intelligent applications.
 
